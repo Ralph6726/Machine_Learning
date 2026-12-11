@@ -1,0 +1,14 @@
+# Môi trường ảo Python
+.venv/
+venv/
+env/
+
+# Cache Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# File rác hệ điều hành & IDE
+.DS_Store
+Thumbs.db
+.vscode/
