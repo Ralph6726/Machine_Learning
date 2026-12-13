@@ -1,0 +1,21 @@
+Biến mục tiêu,Đặc trưng,Độ quan trọng
+nong_do_benzen,cb_s2_nmhc,0.9995678667554689
+nong_do_benzen,cb_s1_co,0.0001231462803485971
+nong_do_benzen,cb_s3_nox,9.917539611386294e-05
+nong_do_benzen,do_am_tuong_doi,6.097548105460476e-05
+nong_do_benzen,do_am_tuyet_doi,5.978737839726249e-05
+nong_do_benzen,nhiet_do,3.177590962421858e-05
+nong_do_benzen,gio,2.7237853697216712e-05
+nong_do_benzen,cb_s5_o3,1.6233162913558195e-05
+nong_do_benzen,thang,7.033171895336796e-06
+nong_do_benzen,cb_s4_no2,6.768610486450963e-06
+nong_do_co,cb_s2_nmhc,0.8753462600098108
+nong_do_co,nhiet_do,0.02624450447886141
+nong_do_co,cb_s1_co,0.025010685004662365
+nong_do_co,cb_s3_nox,0.016957795591713683
+nong_do_co,cb_s5_o3,0.011674738621819752
+nong_do_co,gio,0.011000900995453786
+nong_do_co,thang,0.009802217781801193
+nong_do_co,do_am_tuyet_doi,0.008668167711645924
+nong_do_co,cb_s4_no2,0.007968520428135603
+nong_do_co,do_am_tuong_doi,0.007326209376095385

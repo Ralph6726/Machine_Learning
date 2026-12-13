@@ -1,0 +1,10 @@
+{
+  "nong_do_co": {
+    "n_estimators": 500,
+    "max_depth": null
+  },
+  "nong_do_benzen": {
+    "n_estimators": 100,
+    "max_depth": 11
+  }
+}
